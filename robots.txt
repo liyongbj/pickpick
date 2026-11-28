@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liyongbj.github.io/pickpick/sitemap.xml

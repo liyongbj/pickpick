@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PickPick User Support</title>
+  <meta name="description" content="PickPick user support, troubleshooting information, contact email, and privacy policy.">
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fff9e8;
+      --card: #fffef8;
+      --text: #201c16;
+      --muted: #6f6558;
+      --line: #eadfca;
+      --accent: #9a5f00;
+      --accent-soft: #fff0bd;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: linear-gradient(180deg, #fff4c9 0, var(--background) 280px);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page { width: min(820px, calc(100% - 32px)); margin: 0 auto; padding: 40px 0 64px; }
+    .card { padding: 36px; border: 1px solid var(--line); border-radius: 24px; background: rgba(255, 254, 248, 0.96); box-shadow: 0 18px 50px rgba(91, 64, 20, 0.08); }
+    header { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 44px); line-height: 1.18; }
+    h2 { margin: 30px 0 10px; font-size: 21px; line-height: 1.35; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 7px 0; }
+    a { color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
+    .muted { color: var(--muted); }
+    .contact { margin: 22px 0 0; padding: 18px; border: 1px solid #efd78f; border-radius: 16px; background: var(--accent-soft); }
+    .footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    .language-switcher { display: flex; gap: 10px; flex: 0 0 auto; }
+    .language-button { min-height: 40px; padding: 7px 9px; border: 0; border-bottom: 2px solid transparent; color: var(--muted); background: transparent; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .language-button[aria-pressed="true"] { color: var(--accent); border-bottom-color: currentColor; }
+    .language-button:focus-visible { outline: 3px solid rgba(154, 95, 0, 0.25); outline-offset: 2px; }
+    html[data-language="en"] [data-content="zh-CN"], html[data-language="zh-CN"] [data-content="en"] { display: none; }
+
+    @media (max-width: 620px) {
+      .page { width: min(100% - 24px, 820px); padding-top: 20px; }
+      .card { padding: 24px 20px; border-radius: 20px; }
+      header { gap: 12px; }
+      .language-switcher { gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <header>
+        <div data-content="en" lang="en">
+          <h1>User Support</h1>
+          <p class="muted">PickPick</p>
+        </div>
+        <div data-content="zh-CN" lang="zh-CN">
+          <h1>用户支持</h1>
+          <p class="muted">PickPick（喵喵选）</p>
+        </div>
+        <div class="language-switcher" role="group" aria-label="Language / 语言">
+          <button class="language-button" type="button" data-language="en" aria-pressed="true">EN</button>
+          <button class="language-button" type="button" data-language="zh-CN" aria-pressed="false">简体中文</button>
+        </div>
+      </header>
+
+      <div data-content="en" lang="en">
+        <p>Thank you for using PickPick. If you have a question, suggestion, or bug report, contact us by email.</p>
+        <div class="contact"><strong>Email:</strong> <a href="mailto:liyong.bj@hotmail.com?subject=PickPick%20Support">liyong.bj@hotmail.com</a></div>
+
+        <h2>What to include</h2>
+        <p>Useful details help us investigate more quickly:</p>
+        <ul>
+          <li>your iPhone or Apple Watch model;</li>
+          <li>the iOS or watchOS version and PickPick version;</li>
+          <li>your app language and the screen where the issue occurred;</li>
+          <li>steps to reproduce the issue and the result you expected; and</li>
+          <li>a screenshot, if it helps and contains no sensitive information.</li>
+        </ul>
+
+        <h2>Quick help</h2>
+        <ul>
+          <li><strong>Reminders do not appear:</strong> Check PickPick's notification permission in system settings and confirm that the reminder is enabled in the App.</li>
+          <li><strong>Apple Watch content is not updated:</strong> Confirm that the watch is paired, the PickPick watch app is installed, and Bluetooth/Wi-Fi communication is available. Then open PickPick on the iPhone and watch again.</li>
+          <li><strong>A custom wheel or favorite is missing:</strong> Check that the App is using the same language workspace in which the item was created or saved.</li>
+        </ul>
+
+        <h2>Privacy</h2>
+        <p>Before sending a screenshot or description, remove any information you do not want to share. See the <a href="privacy.html">PickPick Privacy Policy</a> for details about local data and support emails.</p>
+      </div>
+
+      <div data-content="zh-CN" lang="zh-CN">
+        <p>感谢您使用 PickPick。如果您有使用问题、建议或错误反馈，可以通过邮件联系我们。</p>
+        <div class="contact"><strong>联系邮箱：</strong><a href="mailto:liyong.bj@hotmail.com?subject=PickPick%20%E7%94%A8%E6%88%B7%E6%94%AF%E6%8C%81">liyong.bj@hotmail.com</a></div>
+
+        <h2>反馈时建议提供</h2>
+        <p>以下信息有助于我们更快定位问题：</p>
+        <ul>
+          <li>iPhone 或 Apple Watch 型号；</li>
+          <li>iOS 或 watchOS 版本，以及 PickPick 版本；</li>
+          <li>应用语言和出现问题的页面；</li>
+          <li>复现步骤和您期望的结果；</li>
+          <li>不含敏感信息的相关截图。</li>
+        </ul>
+
+        <h2>常见问题</h2>
+        <ul>
+          <li><strong>没有收到提醒：</strong>请在系统设置中检查 PickPick 的通知权限，并确认应用内对应提醒已开启。</li>
+          <li><strong>Apple Watch 内容没有更新：</strong>请确认手表已配对、已安装 PickPick 手表应用，并且蓝牙或无线网络通信可用，然后重新打开 iPhone 和手表上的 PickPick。</li>
+          <li><strong>找不到自定义转盘或收藏：</strong>请检查当前应用语言是否与创建或收藏该内容时使用的语言工作区一致。</li>
+        </ul>
+
+        <h2>隐私说明</h2>
+        <p>发送截图或问题描述前，请移除不希望分享的信息。有关本地数据和支持邮件的处理方式，请查看 <a href="privacy.html">PickPick 隐私政策</a>。</p>
+      </div>
+
+      <footer class="footer">Last updated / 最后更新：2026-08-30 · <a href="privacy.html">Privacy Policy / 隐私政策</a></footer>
+    </article>
+  </main>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const buttons = document.querySelectorAll("[data-language]");
+      let selected = "en";
+
+      try {
+        const saved = localStorage.getItem("pickpick-document-language");
+        if (saved === "en" || saved === "zh-CN") selected = saved;
+      } catch (_) {}
+
+      const setLanguage = (language, persist) => {
+        root.dataset.language = language;
+        root.lang = language;
+        buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.language === language)));
+        if (persist) {
+          try { localStorage.setItem("pickpick-document-language", language); } catch (_) {}
+        }
+      };
+
+      buttons.forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.language, true)));
+      setLanguage(selected, false);
+    })();
+  </script>
+</body>
+</html>

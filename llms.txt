@@ -1,0 +1,21 @@
+# PickPick
+
+> What to eat, what to do, who goes first? Make everyday choices more fun with PickPick's wheel, coin, cards, fortunes, and group game.
+
+## Languages
+- [English](https://liyongbj.github.io/pickpick/en/)
+- [日本語](https://liyongbj.github.io/pickpick/ja/)
+- [Deutsch](https://liyongbj.github.io/pickpick/de/)
+- [Español](https://liyongbj.github.io/pickpick/es/)
+- [Français](https://liyongbj.github.io/pickpick/fr/)
+- [한국어](https://liyongbj.github.io/pickpick/ko/)
+- [Italiano](https://liyongbj.github.io/pickpick/it/)
+- [Português (Brasil)](https://liyongbj.github.io/pickpick/pt-br/)
+- [简体中文](https://liyongbj.github.io/pickpick/zh-hans/)
+- [繁體中文](https://liyongbj.github.io/pickpick/zh-hant/)
+
+## Support
+- [Support](https://liyongbj.github.io/pickpick/support.html)
+- [Privacy policy](https://liyongbj.github.io/pickpick/privacy.html)
+- [App Store](https://apps.apple.com/app/id6804692371)
+

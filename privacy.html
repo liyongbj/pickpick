@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PickPick Privacy Policy</title>
+  <meta name="description" content="PickPick privacy policy: no account, advertising, tracking, or developer-operated cloud service; app data stays on your devices.">
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fff9e8;
+      --card: #fffef8;
+      --text: #201c16;
+      --muted: #6f6558;
+      --line: #eadfca;
+      --accent: #9a5f00;
+      --accent-soft: #fff0bd;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: linear-gradient(180deg, #fff4c9 0, var(--background) 280px);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0 64px;
+    }
+
+    .card {
+      padding: 36px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 254, 248, 0.96);
+      box-shadow: 0 18px 50px rgba(91, 64, 20, 0.08);
+    }
+
+    header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 44px); line-height: 1.18; }
+    h2 { margin: 30px 0 10px; font-size: 21px; line-height: 1.35; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 7px 0; }
+    a { color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
+    .muted { color: var(--muted); }
+    .summary { margin: 24px 0 0; padding: 18px; border-radius: 16px; background: var(--accent-soft); }
+    .footer { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+    .language-switcher { display: flex; gap: 10px; flex: 0 0 auto; }
+    .language-button {
+      min-height: 40px;
+      padding: 7px 9px;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
+      background: transparent;
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .language-button[aria-pressed="true"] { color: var(--accent); border-bottom-color: currentColor; }
+    .language-button:focus-visible { outline: 3px solid rgba(154, 95, 0, 0.25); outline-offset: 2px; }
+
+    html[data-language="en"] [data-content="zh-CN"],
+    html[data-language="zh-CN"] [data-content="en"] { display: none; }
+
+    @media (max-width: 620px) {
+      .page { width: min(100% - 24px, 860px); padding-top: 20px; }
+      .card { padding: 24px 20px; border-radius: 20px; }
+      header { gap: 12px; }
+      .language-switcher { gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <header>
+        <div data-content="en" lang="en">
+          <h1>Privacy Policy</h1>
+          <p class="muted">PickPick</p>
+        </div>
+        <div data-content="zh-CN" lang="zh-CN">
+          <h1>隐私政策</h1>
+          <p class="muted">PickPick（喵喵选）</p>
+        </div>
+        <div class="language-switcher" role="group" aria-label="Language / 语言">
+          <button class="language-button" type="button" data-language="en" aria-pressed="true">EN</button>
+          <button class="language-button" type="button" data-language="zh-CN" aria-pressed="false">简体中文</button>
+        </div>
+      </header>
+
+      <div data-content="en" lang="en">
+        <p class="summary"><strong>In short:</strong> PickPick requires no account and contains no advertising or cross-app tracking. Your choices, custom wheels, favorites, recent items, preferences, and reminders stay on your devices. Limited pseudonymous usage analytics help improve the App.</p>
+
+        <h2>1. Information handled by the App</h2>
+        <p>PickPick stores information needed to provide its features locally on your iPhone or Apple Watch, including:</p>
+        <ul>
+          <li>custom wheel content, favorites, recent items, and selection settings;</li>
+          <li>app language and other preferences; and</li>
+          <li>local reminder settings and notification authorization status.</li>
+        </ul>
+        <p>The App does not require you to create an account or provide your name, phone number, or email address.</p>
+
+        <h2>2. Collection, advertising, and tracking</h2>
+        <p>The App uses Google Firebase Analytics to process limited pseudonymous usage information, such as app launches, sessions, interactions, and basic device and app information. This helps the developer understand feature usage and improve reliability. The App does not send your choices, custom wheel content, favorites, or recent items through analytics, and it does not use analytics for advertising or cross-app tracking. Google processes analytics data under its own privacy policy and applicable service terms.</p>
+
+        <h2>3. Apple services and device communication</h2>
+        <ul>
+          <li><strong>Saving result images:</strong> When you tap “Save to Photos,” the App requests permission only to add the selected result image to your photo library. It does not read your existing photos or send these images to the developer. You can revoke permission in Settings and delete saved images in Photos. Saved images remain in Photos after uninstalling the App and follow your system photo synchronization settings.</li>
+          <li><strong>Notifications:</strong> If enabled, reminders are scheduled and displayed locally by the operating system. You can change notification permission in system settings.</li>
+          <li><strong>Apple Watch:</strong> The App uses Apple's WatchConnectivity service to send the language and wheel information needed by the paired watch. This is device-to-device communication managed by Apple, not an upload to the developer's server.</li>
+          <li><strong>Backups and the App Store:</strong> Apple may process downloads, purchases, diagnostics, and device backups under its own policies. The developer cannot access the contents of your iCloud device backup.</li>
+        </ul>
+
+        <h2>4. Support emails</h2>
+        <p>If you contact support, your email address, message, and any information you choose to include—such as device model, system version, app version, language, time zone, or screenshot—will be used only to respond to and troubleshoot your request. Please avoid including unnecessary personal or sensitive information.</p>
+
+        <h2>5. Retention and your choices</h2>
+        <p>Local data remains on your device until you change or delete it, or uninstall the App. Data included in an Apple-managed backup is controlled by your backup settings. Analytics data is retained according to the configured Firebase and Google Analytics retention settings. You may edit or delete custom wheel content in the App, disable notifications in system settings, and uninstall the App to remove its local data from the device.</p>
+
+        <h2>6. Children</h2>
+        <p>PickPick is not directed to children under 13 and does not knowingly collect children's personal information.</p>
+
+        <h2>7. Changes and contact</h2>
+        <p>This policy may be updated when the App's features or legal requirements change. The latest version will be published on this page. Questions about privacy can be sent to <a href="mailto:liyong.bj@hotmail.com">liyong.bj@hotmail.com</a>.</p>
+      </div>
+
+      <div data-content="zh-CN" lang="zh-CN">
+        <p class="summary"><strong>简要说明：</strong>PickPick 无需注册账号，不含广告，也不进行跨应用追踪。您的选择记录、自定义转盘、收藏、最近使用、偏好和提醒均保存在自己的设备上。应用会处理有限的假名化使用分析数据，用于改进产品。</p>
+
+        <h2>1. 本应用处理的信息</h2>
+        <p>为了提供功能，PickPick 会在您的 iPhone 或 Apple Watch 本地保存：</p>
+        <ul>
+          <li>自定义转盘内容、收藏、最近使用和选择设置；</li>
+          <li>应用语言及其他偏好；</li>
+          <li>本地提醒设置和通知授权状态。</li>
+        </ul>
+        <p>本应用不要求注册或登录，也不要求您提供姓名、手机号或邮箱地址。</p>
+
+        <h2>2. 数据收集、广告与追踪</h2>
+        <p>本应用使用 Google Firebase Analytics 处理有限的假名化使用信息，例如应用启动、会话、交互以及基本的设备和应用信息，用于了解功能使用情况并改进稳定性。您的选择结果、自定义转盘内容、收藏和最近使用不会通过统计分析发送；统计数据不会用于广告或跨应用追踪。Google 会依照其隐私政策和适用的服务条款处理统计数据。</p>
+
+        <h2>3. Apple 服务与设备通信</h2>
+        <ul>
+          <li><strong>保存结果图片：</strong>点击“保存到相册”时，应用仅申请将当前选中的结果图片添加到相册所需的权限，不读取已有照片，也不将这些图片发送给开发者。您可以在系统设置中撤销权限，并在“照片”中删除已保存的图片。卸载应用不会删除相册中的图片；图片的同步由系统照片设置管理。</li>
+          <li><strong>通知：</strong>经您授权后，提醒由操作系统在设备本地安排和显示。您可以随时在系统设置中修改通知权限。</li>
+          <li><strong>Apple Watch：</strong>本应用通过 Apple 的 WatchConnectivity 服务，将配对手表所需的语言和转盘信息在设备之间传输。这是由 Apple 管理的设备间通信，不会上传到开发者服务器。</li>
+          <li><strong>备份与 App Store：</strong>Apple 可能依照其自身政策处理下载、购买、诊断和设备备份。开发者无法访问您的 iCloud 设备备份内容。</li>
+        </ul>
+
+        <h2>4. 支持邮件</h2>
+        <p>当您主动联系支持时，邮件地址、邮件内容，以及您选择附带的设备型号、系统版本、应用版本、语言、时区或截图等信息，仅用于回复和排查问题。请不要发送与问题无关的个人或敏感信息。</p>
+
+        <h2>5. 保存期限与您的控制</h2>
+        <p>本地数据会保存在设备上，直到您修改、删除相关内容或卸载本应用。已进入 Apple 管理的设备备份的数据受您的备份设置控制。统计数据按照 Firebase 和 Google Analytics 中配置的保留期限保存。您可以在应用内编辑或删除自定义转盘，在系统设置中关闭通知，或卸载应用以删除设备上的本地应用数据。</p>
+
+        <h2>6. 未成年人</h2>
+        <p>PickPick 不专门面向 13 岁以下儿童，也不会故意收集儿童个人信息。</p>
+
+        <h2>7. 政策更新与联系</h2>
+        <p>如果产品功能或法律要求发生变化，本政策可能相应更新，最新版本会发布在本页面。如有隐私问题，请发送邮件至 <a href="mailto:liyong.bj@hotmail.com">liyong.bj@hotmail.com</a>。</p>
+      </div>
+
+      <footer class="footer">Last updated / 最后更新：2026-09-06 · <a href="support.html">User Support / 用户支持</a></footer>
+    </article>
+  </main>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const buttons = document.querySelectorAll("[data-language]");
+      let selected = "en";
+
+      try {
+        const saved = localStorage.getItem("pickpick-document-language");
+        if (saved === "en" || saved === "zh-CN") selected = saved;
+      } catch (_) {}
+
+      const setLanguage = (language, persist) => {
+        root.dataset.language = language;
+        root.lang = language;
+        buttons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.language === language)));
+        if (persist) {
+          try { localStorage.setItem("pickpick-document-language", language); } catch (_) {}
+        }
+      };
+
+      buttons.forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.language, true)));
+      setLanguage(selected, false);
+    })();
+  </script>
+</body>
+</html>
